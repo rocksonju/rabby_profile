@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:00:11Z",
+  "updated": "2026-12-14T00:51:40Z",
   "briefs": [
     {
       "date": "2026-06-25",
@@ -1250,6 +1250,11 @@
       "date": "2026-12-13",
       "edition": "evening",
       "file": "brief_2026-12-13_evening.html"
+    },
+    {
+      "date": "2026-12-14",
+      "edition": "morning",
+      "file": "brief_2026-12-14_morning.html"
     }
   ]
 }
