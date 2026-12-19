@@ -14,8 +14,8 @@ trading day.
 |---|---|---|
 | `web/index.html` | the portfolio page, **canonical source** | hand |
 | `index.html` | byte-identical copy of `web/index.html`; this is what Pages serves | `cp` (see below) |
-| `brief/index.html` | Market Brief viewer: date picker + morning/evening toggle, loads a brief into an iframe; deep link `?date=YYYY-MM-DD&edition=morning\|evening` | hand |
-| `calc/index.html` | Portfolio Avg Calculator (Tailwind from CDN) | hand |
+| `brief/index.html` | redirect to the Optimus Portal (`optimus.rabbyz.com/briefs`, since 2026-12-19); old deep links `?date=YYYY-MM-DD&edition=morning\|evening` go to `/briefs/<date>/<edition>`. The old viewer is in git history | hand |
+| `calc/index.html` | redirect to the Optimus Portal (`optimus.rabbyz.com/avg/`, since 2026-12-19). The old calculator is in git history | hand |
 | `briefs/` | `brief_<date>_<edition>.html` + `manifest.json` (`updated`, `briefs[]` sorted ascending) | Morning_News `publish_briefs.py` only |
 | `ticker/latest.json` | DSE close ticker data | Morning_News `news/ticker.py` only |
 | `tools/refresh_gsec_snapshot.py` | refreshes the GSEC panel's embedded data | hand-run |
