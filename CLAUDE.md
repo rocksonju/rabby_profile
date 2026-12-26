@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 The public site **rabbyz.com** for AKM Fazlay Rabby (RABBYZ): static HTML/CSS/JS with no build
 step, no dependencies and no bundler, served by GitHub Pages from `main`. The repo has two
-writers: people edit the pages, and the Morning_News publisher (node `mac` on homeservermac,
+writers: people edit the pages, and the Morning_News publisher (node `dell` on homedell,
 its own clone `/home/briefs/rabby_profile`) commits machine output into it twice every
 trading day.
 
